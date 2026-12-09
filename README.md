@@ -130,3 +130,18 @@ With a `callbackUrl` on a host listed in `FACTORY_INTAKE_CALLBACK_HOSTS`, Forema
 - [eve Marketing Team](https://vercel.com/templates/eve/eve-marketing-team)
 - [eve Personal Agent](https://vercel.com/templates/nuxt/eve-personal-agent)
 - [eve Sanity Copilot](https://vercel.com/templates/eve/eve-sanity-copilot)
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/Aralbalken/eve-software-factory-template/issues
+- General discussion: https://github.com/Aralbalken/eve-software-factory-template/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Aralbalken/eve-software-factory-template&type=Date)](https://star-history.com/#Aralbalken/eve-software-factory-template&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © Aralbalken
